@@ -2,7 +2,7 @@
 set -euo pipefail
 
 REPO="MRxTools87/Style"
-BRANCH="Style-v.1"
+BRANCH="main"
 BASE_URL="https://raw.githubusercontent.com/${REPO}/${BRANCH}"
 
 if [[ -z "${PREFIX:-}" || "$PREFIX" != *com.termux* ]]; then
