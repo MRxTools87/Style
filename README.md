@@ -14,7 +14,7 @@ Tema Fish + Starship untuk Termux dengan tampilan Ubuntu Powerline.
 
 - `install.sh` — memasang Fish, Starship, greeting, helper, dan prompt.
 - `uninstall.sh` — menghapus konfigurasi MEMEKZ (Fish dan Starship tidak dihapus).
-- `config/introvert.fish` — greeting dan helper Fish.
+- `config/introvert.fish` — Salam dan penolong Ikan.
 - `config/starship.toml` — konfigurasi prompt.
 - `fonts/README.md` — rekomendasi dan panduan pemasangan font.
 
