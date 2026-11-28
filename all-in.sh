@@ -1,6 +1,4 @@
 #!/data/data/com.termux/files/usr/bin/bash
-# MEMEKZ STYLE - integrated Termux installer
-# Combines MRxTools87/Style (Fish + Starship) with MEMEKZ color/font manager.
 
 set -uo pipefail
 
@@ -119,6 +117,7 @@ colors_menu() {
 11. Cyber Teal
 12. Cherry
 13. MEMEKZ Custom
+14. TEST PLANGI
 0. Kembali
 EOF
         read -r -p "Pilih tema: " choice
@@ -136,6 +135,7 @@ EOF
             11) theme=("#25262D" "#FF718B" "#7CEBAA" "#F6DA78" "#79BFFF" "#C5A0FF" "#5DE6D0" "#EFFDFC" "#414653" "#FF91A4" "#A0FFC5" "#FFF0A0" "#9DD3FF" "#DBBFFF" "#8BFFF0" "#FFFFFF") ;;
             12) theme=("#302020" "#FF7296" "#9BEF91" "#FFE08A" "#86B8FF" "#D6A0FF" "#70DFE8" "#FFF0F3" "#57323C" "#FF91AA" "#B5FFAA" "#FFF0A5" "#A5CCFF" "#E6B8FF" "#91F4F5" "#FFFFFF") ;;
             13) theme=("#20232D" "#EC60A1" "#4BD1D2" "#F7F0E0" "#BBEDF8" "#EC60A1" "#4BD1D2" "#F7F0E0" "#3A4050" "#FF82B5" "#70E0E0" "#FFF8E8" "#C9F3FC" "#F58AB7" "#8BE5E5" "#FFFFFF") ;;
+            14) theme=("#2cc08c" "#23ffb2" "#8ff0ce" "#89d37f" "#66ff6f" "#43daff" "#3ea3bc" "#8de9ff" "#be85e1" "#c5f4ff" "#ff43b5" "#b53984" "#ff92d4" "#ff3596" "#a1d45b" "#F1FA8C") ;;
             0) return ;;
             *) msg "${R}Pilihan tidak valid.${N}"; pause; continue ;;
         esac
@@ -213,25 +213,30 @@ EOF
 write_shell_theme() {
     mkdir -p "$FISH_DIR/conf.d" "$CONFIG_DIR"
     cat > "$FISH_CONF" <<'FISH'
-# MEMEKZ Ubuntu Powerline - Fish greeting and helper commands
-# Starship owns the prompt; this file intentionally does not define fish_prompt.
 function fish_greeting
-    set_color brcyan
-    echo "╭────────────────────────────────────────╮"
-    set_color yellow
-    echo "│           MEMEKZ TERMINAL PRO          │"
-    set_color brcyan
-    echo "╰────────────────────────────────────────╯"
-    set_color green
+    set_color "#00FFFF"
+    echo "╔══════════════════════════════════════════════>"
+    set_color "#FFFFFF"
+    set_color "#FFD700"
+    echo " ▄█▀▀██ ▀█▀▀█▄ ▄█▀▀██ ▄█▀▀██ ▀█ ▀█▀▀█▄ ▄█▀▀██ "
+    echo " ██▀▄ ▄ ██▐▌██ ██■▄▄▄ ██■▄▄▄ ██ ██▐▌██ ██▀▄ ▄ "
+    echo " ██· ▄▄ ██▐▌██ ██  ██ ██  ██ ██ ██▐▌██ ██· ▄▄ "
+    echo "  ▀▀▀▀▀ ▀▀  ▀▀  ▀▀▀▀▀  ▀▀▀▀▀ ▀▀ ▀▀  ▀▀  ▀▀▀▀▀ "
+    set_color "#FFD700"
+    set_color "#FFFFFF"
+    echo "╚══════════════════════════════════════════════>"
+    set_color "#00FFFF"
+    set_color "#FF9100"
     echo "  SYSTEM  : ANDROID / TERMUX"
     echo "  SHELL   : FISH"
     echo "  STATUS  : ONLINE"
-    set_color brblue
+    set_color "#FF9100"
     echo "  ──────────────────────────────────────"
-    set_color bryellow
+    set_color "#FF69B4"
     echo -n "  DATE    : "
     date "+%d-%m-%Y %H:%M:%S"
-    set_color normal
+    set_color "#FF69B4"
+    set_color "#FFFFFF"
     echo
 end
 
@@ -274,7 +279,7 @@ FISH
 add_newline = false
 palette = "memekz_ubuntu"
 format = """
-[ MEMEKZ](bold fg:#FFFFFF bg:#77216F)[@JANDA ](bold fg:#FFFFFF bg:#77216F)[](fg:#77216F bg:#E95420)$directory[](fg:#E95420 bg:#3465A4)$git_branch$git_status[](fg:#3465A4)
+[ root](bold fg:#FFFFFF bg:#77216F)[@termux ](bold fg:#FFFFFF bg:#77216F)[](fg:#77216F bg:#E95420)$directory[](fg:#E95420 bg:#3465A4)$git_branch$git_status[](fg:#3465A4)
 $character"""
 [palettes.memekz_ubuntu]
 purple = "#77216F"
@@ -299,9 +304,9 @@ format = "[ $symbol$branch]($style)"
 style = "bold fg:#FFFFFF bg:#3465A4"
 format = "[ $all_status$ahead_behind ]($style)"
 [character]
-success_symbol = "[➜❯](bold fg:#00BFFF)"
-error_symbol = "[➜❯](bold fg:#00BFFF)"
-vimcmd_symbol = "[➜❯](bold fg:#00BFFF)"
+success_symbol = "[✘](bold fg:#00BFFF)"
+error_symbol = "[✘](bold fg:#00BFFF)"
+vimcmd_symbol = "[✘](bold fg:#00BFFF)"
 TOML
 
     cat > "$STARSHIP_INIT" <<'FISH'
