@@ -3,11 +3,14 @@
 
 function fish_greeting
     set_color brcyan
-    echo "╭────────────────────────────────────────╮"
+    echo "╔══════════════════════════════════════════════>"
     set_color yellow
-    echo "│           MEMEKZ TERMINAL PRO          │"
+    echo " ▄█▀▀██ ▀█▀▀█▄ ▄█▀▀██ ▄█▀▀██ ▀█ ▀█▀▀█▄ ▄█▀▀██ "
+    echo " ██▀▄ ▄ ██▐▌██ ██■▄▄▄ ██■▄▄▄ ██ ██▐▌██ ██▀▄ ▄ "
+    echo " ██· ▄▄ ██▐▌██ ██  ██ ██  ██ ██ ██▐▌██ ██· ▄▄ "
+    echo "  ▀▀▀▀▀ ▀▀  ▀▀  ▀▀▀▀▀  ▀▀▀▀▀ ▀▀ ▀▀  ▀▀  ▀▀▀▀▀ "
     set_color brcyan
-    echo "╰────────────────────────────────────────╯"
+    echo "╚══════════════════════════════════════════════>"
     set_color green
     echo "  SYSTEM  : ANDROID / TERMUX"
     echo "  SHELL   : FISH"
